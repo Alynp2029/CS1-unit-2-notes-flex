@@ -1,1 +1,33 @@
 
+.flex-item{
+    background: pink;
+    min-height: 50px;
+    min-width: 50px;
+    border: 2px solid black;
+}
+.flex-container{
+    border: 2px solid black;
+    align-items: stretch;
+
+
+    display: flex;
+    justify-content: space-evenly;
+    height: 100px;
+    
+}
+.flex-container-col{
+    display: flex;
+    flex-direction: column;
+      justify-content: space-around;
+      align-items: start;
+
+
+      border: 2px solid darkblue;
+}
+#special{
+    background: darkgreen;
+    flex-grow: 1;
+}
+    
+ 
+
